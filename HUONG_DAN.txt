@@ -1,0 +1,28 @@
+GẮP CHỮ HÁN 2.1 – BẢN PWA OFFLINE
+==================================
+Bản HTML độc lập: dùng trực tiếp trên MacBook, không cần máy chủ.
+Bộ PWA này dành cho iPhone/iPad, MacBook và các thiết bị có trình duyệt hỗ trợ service worker.
+
+CÀI ĐẶT TRÊN IPHONE/IPAD (cần mạng trong lần cài đầu tiên)
+1. Giải nén ZIP. Đưa các tệp index.html, sw.js, manifest.webmanifest và ba icon PNG lên cùng thư mục của một website HTTPS (ví dụ GitHub Pages hoặc Firebase Hosting).
+2. Mở địa chỉ HTTPS bằng Safari. Vào Tìm chữ > Nguồn dữ liệu và chế độ offline; đợi thông báo “Đã lưu ứng dụng ngoại tuyến”.
+3. Bấm Chia sẻ > Thêm vào màn hình chính > Thêm. Mở icon mới, khi vẫn có mạng, đợi lại thông báo xác nhận offline.
+4. Bật chế độ máy bay, đóng/mở app và thử chức năng. Sau đó có thể dùng không cần mạng.
+Lưu ý: iOS Files có thể chỉ xem trước HTML, không thực thi JavaScript; không thể đảm bảo mở tệp HTML trực tiếp từ Files chạy như app. PWA lưu cục bộ; dữ liệu có thể mất nếu xóa dữ liệu website/gỡ app hoặc hệ điều hành dọn bộ nhớ. Nếu mất cache cần truy cập lại khi có mạng. Lịch sử trên mỗi thiết bị riêng biệt.
+
+CÁCH LUYỆN:
+- Chọn 10 chữ > tự chọn, dán 10 chữ hoặc tìm từ kho.
+- Chạm một chữ trong văn bản rồi chạm giỏ. MacBook có thể dùng chuột kéo thả.
+- Kho 4.000 hỗ trợ tìm chữ, Bính âm, âm Hán Việt và nghĩa; chọn 10 chữ để luyện.
+- Thống kê lưu 5 lượt hoàn thành gần nhất trên thiết bị.
+- Dữ liệu gồm 4.000 chữ duy nhất từ bảng tần suất BLCU, ưu tiên giản thể và loại trùng.
+- Dữ liệu từ CVDICT, hanviet-pinyin-wordlist, Unicode Unihan; xem nguồn và giấy phép trong ứng dụng. Một số âm Hán Việt chưa xác minh được ghi rõ, không bịa âm.
+
+PHIÊN BẢN 2.1
+- Kho truyện: 39 truyện (36 truyện mới), lọc mức độ/chủ đề, sắp xếp theo số chữ trùng với bộ đang chơi.
+- Chọn chơi với 10 chữ hiện tại hoặc để hệ thống chọn 10 chữ có trong truyện.
+- Nếu có chữ không xuất hiện trong truyện, luyện thêm ở phần bổ trợ riêng.
+- Tìm chữ: chọn trường Chữ Hán, Bính âm, Hán Việt, Nghĩa Việt. Bính âm hỗ trợ dấu thanh hoặc số thanh (xue2).
+- Chạm + Chọn để thêm, xóa chip để bỏ; đủ 10 chữ bấm Chơi.
+- Thống kê truyện hoàn thành và tóm tắt tiếng Việt để đối chiếu.
+- Nếu đã cài bản 2.0 ở cùng URL, cập nhật toàn bộ tệp trên máy chủ, mở khi có mạng để service worker mới được tải; đóng/mở lại ứng dụng trước khi kiểm tra offline.
